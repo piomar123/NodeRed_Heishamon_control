@@ -109,6 +109,11 @@ if len(funnel) != 1:
     sys.exit(f"expected one node feeding 'Dynamic MQTT out', found {len(funnel)}")
 gate = add(TAB_MANAGERS, {"type": "function", "name": "Piomar setpoint filter",
                           "func": ("// piomar: Node-RED must not change heat setpoints or curves\n"
+                                   "// except the zone 2 room setpoint typed in Settings (change 13) and its retries\n"
+                                   "if (msg.topic.endsWith('/commands/SetZ2HeatRequestTemperature')) {\n"
+                                   "    if (msg.piomarManual === true) { context.set('manualZ2', msg.payload); return msg; }\n"
+                                   "    if (msg._hpRetry === true && Number(msg.payload) === context.get('manualZ2')) { return msg; }\n"
+                                   "}\n"
                                    f"if (/{SETPOINT_FILTER.replace('/', chr(92) + '/')}/.test(msg.topic)) {{\n"
                                    "    const n = (context.get('dropped') || 0) + 1;\n"
                                    "    context.set('dropped', n);\n"
@@ -221,6 +226,45 @@ for confirm, zone, reload in (("418e761f03c6c9cd", "z1", "123d7b6352639620"),
         "        }\n" + node["func"][first_set:])
     get(reload)
     node["wires"][0].append(reload)
+
+# 13. Zone 2 room setpoint in Settings. Upstream dropped the 24.x "Z2-HEAT Setpoint" widget: its
+#     SP manager treats the zone 2 request as a water temperature. Here zone 2 is run by the
+#     Panasonic remote (TOP112 = 2, internal thermostat), so TOP34 is the room target.
+get("280f1a6cbf825ee2").pop("d", None)  # "Zone 2" heading, disabled upstream
+mqtt_out_link = get("8b3d729fe630c248")  # link in "> MQTT OUT"
+notify_link = get("d233c56ec779154b")    # link out "exit to INPUTlogs"
+if get("ed363518f4ab4108")["links"]:     # link out of set.Z2_Heat_Request_Temp (TOP34)
+    sys.exit("TOP34 is used by the upstream dashboard again, re-check change 13")
+z2_out = add(TAB_DASH, {"type": "link out", "name": "Z2 room setpoint to MQTT", "mode": "link",
+                        "links": [mqtt_out_link["id"]], "wires": []})
+mqtt_out_link["links"].append(z2_out)
+z2_cmd = add(TAB_DASH, {"type": "function", "name": "Z2 room setpoint",
+    "func": """if (global.get('MQTT.block_active', "file") == 1) {
+    return [null, {topic: "SYSTEM", payload: "MQTT-Commands are blocked!"}];
+}
+// 2 = internal thermostat, 3 = room sensor; otherwise the setpoint is not a room temperature
+if (![2, 3].includes(Number(global.get('TOP112_Z2_Sensor_Settings', "file")))) {
+    return [null, {topic: "SYSTEM", payload: "Zone 2 is not controlled by room temperature"}];
+}
+const value = Number(msg.payload);
+if (!Number.isInteger(value) || value < 10 || value > 30) { return null; }
+if (value === global.get('TOP34_Z2_Heat_Request_Temp', "file")) { return null; }
+return [{topic: "panasonic_heat_pump/commands/SetZ2HeatRequestTemperature", payload: value, piomarManual: true}, null];""",
+    "outputs": 2, "timeout": 0, "noerr": 0, "initialize": "", "finalize": "", "libs": [],
+    "wires": [[z2_out], [notify_link["id"]]]})
+# send only the last value once the +/- clicks stop
+z2_wait = add(TAB_DASH, {"type": "trigger", "name": "", "op1": "", "op2": "", "op1type": "nul",
+                         "op2type": "payl", "duration": "2", "extend": True, "overrideDelay": False,
+                         "units": "s", "reset": "", "bytopic": "all", "topic": "topic", "outputs": 1,
+                         "wires": [[z2_cmd]]})
+z2_num = add(TAB_DASH, ui_insert_after("26d9e6cf24507b4f", "Line - Zone 2", {
+    "type": "ui_numeric", "name": "Z2 room setpoint", "label": "Room setpoint", "tooltip": "",
+    "width": 0, "height": 0, "wrap": False, "passthru": False, "topic": "z2_room_setpoint",
+    "topicType": "str", "format": "{{value}} °C", "min": "10", "max": "30", "step": 1,
+    "className": "", "wires": [[z2_wait]]}))
+z2_in = add(TAB_DASH, {"type": "link in", "name": "TOP34 zone 2 setpoint",
+                       "links": ["ed363518f4ab4108"], "wires": [[z2_num]]})
+get("ed363518f4ab4108")["links"].append(z2_in)
 
 # 10. Dashboard theme (ui_base is not part of upstream exports)
 flows.append(live["9edb394e313b9143"])

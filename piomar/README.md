@@ -15,8 +15,8 @@ upstream anchor node is missing; on a new release, check the anchors it complain
 | # | Change | Why |
 |---|--------|-----|
 | 1 | MQTT broker `127.0.0.1` | mosquitto on the Pi |
-| 2 | "Piomar Block" after all three SP manager `Block?` nodes (z1, z2, SetCurves) | Node-RED never sends `SetZ1/Z2HeatRequestTemperature` or `SetCurves` (it used to spam identical commands; upstream de-duplicates since 25.x, untested here). In Compensation Curve mode (this heat pump) 26.x sends the SoftStart/RTC shift as `SetCurves` |
-| 2b | "Piomar setpoint filter" in front of "Dynamic MQTT out", the only command publisher | safety net: drops those three topics from any path; its node status counts the drops |
+| 2 | "Piomar Block" after all three SP manager `Block?` nodes (z1, z2, SetCurves) | Node-RED never sends `SetZ1/Z2HeatRequestTemperature` or `SetCurves` by itself (it used to spam identical commands; upstream de-duplicates since 25.x, untested here). In Compensation Curve mode (this heat pump) 26.x sends the SoftStart/RTC shift as `SetCurves` |
+| 2b | "Piomar setpoint filter" in front of "Dynamic MQTT out", the only command publisher | safety net: drops those three topics from any path except change 13; its node status counts the drops |
 | 3 | Force DHW / Force sterilization switches disabled | not used from this dashboard |
 | 4 | `drop LWT` switch on `commands/#` | GoHeishaMon publishes `commands/LWT`; it showed up in the command log and the daily MQTT command counter |
 | 5 | heishamon `Status` and `Internal_Heater_State` changes in the Logs | |
@@ -27,6 +27,7 @@ upstream anchor node is missing; on a new release, check the anchors it complain
 | 10 | Dark theme `ui_base` | not part of upstream exports |
 | 11 | "T_Zone_2 Input Selector" ignores TOP118 below -100 | -128 means no second room thermostat; upstream 26.5.1 used it as the zone 2 room temperature (the older selector had this check) |
 | 12 | "Import from Panasonic" writes `F_CCC.z1/z2.*` and reloads the CCC widgets | upstream still wrote the pre-CCC `war_*` names, so the import changed nothing |
+| 13 | "Room setpoint" for zone 2 in Settings > HEAT | upstream dropped the 24.x control. Zone 2 runs on the remote's room sensor (TOP112 = 2), so `SetZ2HeatRequestTemperature` is its room target. Only this control (and the retries of its value) passes the filter of 2b. The remote's own schedule still overwrites it at its next step |
 
 Already upstream (dropped from the replay): `gte 0` on the Chart Energy switches, powerful mode
 logged when `> 0`, wider charts. Dropped as debug leftovers: `node.warn` in "Check operation
