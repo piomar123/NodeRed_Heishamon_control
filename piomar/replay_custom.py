@@ -246,6 +246,9 @@ z2_cmd = add(TAB_DASH, {"type": "function", "name": "Z2 room setpoint",
 if (![2, 3].includes(Number(global.get('TOP112_Z2_Sensor_Settings', "file")))) {
     return [null, {topic: "SYSTEM", payload: "Zone 2 is not controlled by room temperature"}];
 }
+if (!flow.get('piomar_z2_room_loaded')) { // widget still shows its minimum, not the real setpoint
+    return [null, {topic: "SYSTEM", payload: "Zone 2 room setpoint not loaded yet, try again"}];
+}
 const value = Number(msg.payload);
 if (!Number.isInteger(value) || value < 10 || value > 30) { return null; }
 if (value === global.get('TOP34_Z2_Heat_Request_Temp', "file")) { return null; }
@@ -263,8 +266,24 @@ z2_num = add(TAB_DASH, ui_insert_after("26d9e6cf24507b4f", "Line - Zone 2", {
     "topicType": "str", "format": "{{value}} °C", "min": "10", "max": "30", "step": 1,
     "className": "", "wires": [[z2_wait]]}))
 z2_in = add(TAB_DASH, {"type": "link in", "name": "TOP34 zone 2 setpoint",
-                       "links": ["ed363518f4ab4108"], "wires": [[z2_num]]})
+                       "links": ["ed363518f4ab4108"], "wires": []})
 get("ed363518f4ab4108")["links"].append(z2_in)
+# GoHeishaMon doesn't retain its values: without this the widget shows its minimum after a
+# restart until TOP34 is published again. Load the stored value at start and on page open.
+z2_load = add(TAB_DASH, {"type": "function", "name": "Load Z2 room setpoint",
+    "func": """const value = global.get('TOP34_Z2_Heat_Request_Temp', "file");
+if (!Number.isFinite(value)) { return null; }
+flow.set('piomar_z2_room_loaded', true);
+return {topic: "z2_room_setpoint", payload: value};""",
+    "outputs": 1, "timeout": 0, "noerr": 0, "initialize": "", "finalize": "", "libs": [],
+    "wires": [[z2_num]]})
+N[z2_in]["wires"] = [[z2_load]]
+z2_open = add(TAB_DASH, {"type": "link in", "name": "page opened (Z2 room setpoint)",
+                         "links": ["49ebac0412d87642"], "wires": [[z2_load]]})
+get("49ebac0412d87642")["links"].append(z2_open)  # link out "on_change_GUI"
+add(TAB_DASH, {"type": "inject", "name": "", "props": [{"p": "payload"}], "repeat": "", "crontab": "",
+               "once": True, "onceDelay": "1", "topic": "", "payload": "", "payloadType": "date",
+               "wires": [[z2_load]]})
 
 # 10. Dashboard theme (ui_base is not part of upstream exports)
 flows.append(live["9edb394e313b9143"])

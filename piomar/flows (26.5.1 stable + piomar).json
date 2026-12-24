@@ -7384,7 +7384,7 @@
             "de7c5c2916599040",
             "b7556729d886d04c",
             "ef67705f79094d57",
-            "3a1d93fc35a2d90f"
+            "210c351f543f8035"
         ],
         "x": 1350,
         "y": 2380,
@@ -7751,7 +7751,7 @@
         "y": 2440,
         "wires": [
             [
-                "4c2996c64fc281da"
+                "ea7279d1b9296e5d"
             ]
         ]
     },
@@ -17751,7 +17751,7 @@
         "wires": [
             [
                 "4b0bb57d44bd8bb1",
-                "9623650fa086a5f2"
+                "9fbb31bad550610c"
             ]
         ]
     },
@@ -17800,7 +17800,7 @@
         "wires": [
             [
                 "b4d652a4c0313e8a",
-                "c7ce3416e4b51b7f"
+                "03c12ed0f1c29fbe"
             ]
         ]
     },
@@ -38222,7 +38222,7 @@
             "523f5df80a888723",
             "6a7fa8b57f2d9800",
             "8627726ba882e493",
-            "2596088880e4b427"
+            "e25399e122b76e92"
         ],
         "x": 1525,
         "y": 3180,
@@ -39603,7 +39603,7 @@
             "05c67c5f7508a04d",
             "2347fd7ebf82b618",
             "523f5df80a888723",
-            "66796e80065b99bc"
+            "18d579a434553d86"
         ],
         "x": 1525,
         "y": 3240,
@@ -45402,7 +45402,7 @@
         "name": "link out 88",
         "mode": "link",
         "links": [
-            "9d1f1650a9ef986e"
+            "3e4b90ec8fc4eb0c"
         ],
         "x": 1515,
         "y": 3440,
@@ -52008,7 +52008,7 @@
         "y": 1040,
         "wires": [
             [
-                "481e1a2aa8a14468"
+                "31562545faf74157"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -52858,7 +52858,7 @@
         "y": 1160,
         "wires": [
             [
-                "5b965622adcc31bb"
+                "ab7e8145d6251ced"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53015,7 +53015,7 @@
         "y": 1100,
         "wires": [
             [
-                "187f824354df9e2c"
+                "6850df4ca3af8371"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53460,7 +53460,7 @@
             "7a69672de5ef63dc",
             "1198aff12514253c",
             "880307044a34f772",
-            "79d554824d972326"
+            "fceb0c4ab3995eb8"
         ],
         "x": 1490,
         "y": 1680,
@@ -53640,7 +53640,7 @@
         "y": 1680,
         "wires": [
             [
-                "398078899514f099"
+                "442f8c743cee5667"
             ],
             []
         ]
@@ -82709,7 +82709,8 @@
             "836e280d214473ba",
             "901c1c1dfbe65b3b",
             "b5936f69e6b31d58",
-            "bb3079717b437055"
+            "bb3079717b437055",
+            "43eb270a6ba0cb22"
         ],
         "x": 1035,
         "y": 100,
@@ -90622,11 +90623,11 @@
                 "9dc404968dc9524f"
             ]
         ],
-        "id": "481e1a2aa8a14468",
+        "id": "31562545faf74157",
         "z": "43c4ee3ee4757f3c",
         "x": 200,
         "y": 2340,
-        "g": "30612557214c4a85"
+        "g": "3748e0f21c43cf77"
     },
     {
         "type": "function",
@@ -90643,11 +90644,11 @@
                 "fd8bde63ad7a06e0"
             ]
         ],
-        "id": "187f824354df9e2c",
+        "id": "6850df4ca3af8371",
         "z": "43c4ee3ee4757f3c",
         "x": 460,
         "y": 2340,
-        "g": "30612557214c4a85"
+        "g": "3748e0f21c43cf77"
     },
     {
         "type": "function",
@@ -90665,11 +90666,11 @@
                 "a417c431a7b40824"
             ]
         ],
-        "id": "5b965622adcc31bb",
+        "id": "ab7e8145d6251ced",
         "z": "43c4ee3ee4757f3c",
         "x": 720,
         "y": 2340,
-        "g": "30612557214c4a85"
+        "g": "3748e0f21c43cf77"
     },
     {
         "type": "function",
@@ -90686,11 +90687,11 @@
                 "dece019c79a07993"
             ]
         ],
-        "id": "398078899514f099",
+        "id": "442f8c743cee5667",
         "z": "43c4ee3ee4757f3c",
         "x": 980,
         "y": 2340,
-        "g": "30612557214c4a85"
+        "g": "3748e0f21c43cf77"
     },
     {
         "type": "switch",
@@ -90713,11 +90714,11 @@
                 "12df328367013dd2"
             ]
         ],
-        "id": "4c2996c64fc281da",
+        "id": "ea7279d1b9296e5d",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4560,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "change",
@@ -90743,11 +90744,11 @@
                 "tot": "str"
             }
         ],
-        "id": "24b45ba1512138c9",
+        "id": "08bf514b91afdf78",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4560,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "rbe",
@@ -90761,14 +90762,14 @@
         "topi": "topic",
         "wires": [
             [
-                "24b45ba1512138c9"
+                "08bf514b91afdf78"
             ]
         ],
-        "id": "1b96b385f86ecca3",
+        "id": "40cacfbe82893709",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4560,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "mqtt in",
@@ -90783,14 +90784,14 @@
         "inputs": 0,
         "wires": [
             [
-                "1b96b385f86ecca3"
+                "40cacfbe82893709"
             ]
         ],
-        "id": "e99392eccc5ae83c",
+        "id": "971e244bc82e7f1b",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4560,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "link out",
@@ -90800,11 +90801,11 @@
             "031e62b0bf3df7d7"
         ],
         "wires": [],
-        "id": "3a1d93fc35a2d90f",
+        "id": "210c351f543f8035",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4620,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "change",
@@ -90816,7 +90817,7 @@
         "reg": false,
         "wires": [
             [
-                "3a1d93fc35a2d90f"
+                "210c351f543f8035"
             ]
         ],
         "rules": [
@@ -90830,11 +90831,11 @@
                 "tot": "str"
             }
         ],
-        "id": "52f9b4edd6e8ff7a",
+        "id": "200323d31fb78fb6",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4620,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "rbe",
@@ -90848,14 +90849,14 @@
         "topi": "topic",
         "wires": [
             [
-                "52f9b4edd6e8ff7a"
+                "200323d31fb78fb6"
             ]
         ],
-        "id": "7291398a583dc4e8",
+        "id": "9a9b167fc090b052",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4620,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "mqtt in",
@@ -90870,14 +90871,14 @@
         "inputs": 0,
         "wires": [
             [
-                "7291398a583dc4e8"
+                "9a9b167fc090b052"
             ]
         ],
-        "id": "0574700da85c9997",
+        "id": "7bacaead95fa047e",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4620,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_gauge",
@@ -90902,11 +90903,11 @@
         "wires": [],
         "group": "1179fa790d2d89ca",
         "order": 18,
-        "id": "a492dcb828761785",
+        "id": "0d5351a92c34c2c0",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4680,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_gauge",
@@ -90931,11 +90932,11 @@
         "wires": [],
         "group": "1179fa790d2d89ca",
         "order": 19,
-        "id": "9623650fa086a5f2",
+        "id": "9fbb31bad550610c",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4680,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "link in",
@@ -90945,14 +90946,14 @@
         ],
         "wires": [
             [
-                "a492dcb828761785"
+                "0d5351a92c34c2c0"
             ]
         ],
-        "id": "2596088880e4b427",
+        "id": "e25399e122b76e92",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4680,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_gauge",
@@ -90977,11 +90978,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 16,
-        "id": "acc312c15c87ea11",
+        "id": "cbb61cf86abf1b83",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4680,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_gauge",
@@ -91006,11 +91007,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 17,
-        "id": "c7ce3416e4b51b7f",
+        "id": "03c12ed0f1c29fbe",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4740,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "link in",
@@ -91020,14 +91021,14 @@
         ],
         "wires": [
             [
-                "acc312c15c87ea11"
+                "cbb61cf86abf1b83"
             ]
         ],
-        "id": "66796e80065b99bc",
+        "id": "18d579a434553d86",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4740,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_text",
@@ -91045,11 +91046,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 7,
-        "id": "9045234ea77f5b9f",
+        "id": "0e1b0148208323c4",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4740,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "mqtt in",
@@ -91064,14 +91065,14 @@
         "inputs": 0,
         "wires": [
             [
-                "9045234ea77f5b9f"
+                "0e1b0148208323c4"
             ]
         ],
-        "id": "f7d0299608e240dc",
+        "id": "72f54cc05d171aa1",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4740,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_text",
@@ -91089,11 +91090,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 11,
-        "id": "56f5f94d004976eb",
+        "id": "287a7e95071efdd2",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4800,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "mqtt in",
@@ -91108,14 +91109,14 @@
         "inputs": 0,
         "wires": [
             [
-                "56f5f94d004976eb"
+                "287a7e95071efdd2"
             ]
         ],
-        "id": "a5a4b87c5e62f175",
+        "id": "aa094bd0b6c2a8ee",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4800,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "link out",
@@ -91125,16 +91126,16 @@
             "8b3d729fe630c248"
         ],
         "wires": [],
-        "id": "79d554824d972326",
+        "id": "fceb0c4ab3995eb8",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4800,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "function",
         "name": "Z2 room setpoint",
-        "func": "if (global.get('MQTT.block_active', \"file\") == 1) {\n    return [null, {topic: \"SYSTEM\", payload: \"MQTT-Commands are blocked!\"}];\n}\n// 2 = internal thermostat, 3 = room sensor; otherwise the setpoint is not a room temperature\nif (![2, 3].includes(Number(global.get('TOP112_Z2_Sensor_Settings', \"file\")))) {\n    return [null, {topic: \"SYSTEM\", payload: \"Zone 2 is not controlled by room temperature\"}];\n}\nconst value = Number(msg.payload);\nif (!Number.isInteger(value) || value < 10 || value > 30) { return null; }\nif (value === global.get('TOP34_Z2_Heat_Request_Temp', \"file\")) { return null; }\nreturn [{topic: \"panasonic_heat_pump/commands/SetZ2HeatRequestTemperature\", payload: value, piomarManual: true}, null];",
+        "func": "if (global.get('MQTT.block_active', \"file\") == 1) {\n    return [null, {topic: \"SYSTEM\", payload: \"MQTT-Commands are blocked!\"}];\n}\n// 2 = internal thermostat, 3 = room sensor; otherwise the setpoint is not a room temperature\nif (![2, 3].includes(Number(global.get('TOP112_Z2_Sensor_Settings', \"file\")))) {\n    return [null, {topic: \"SYSTEM\", payload: \"Zone 2 is not controlled by room temperature\"}];\n}\nif (!flow.get('piomar_z2_room_loaded')) { // widget still shows its minimum, not the real setpoint\n    return [null, {topic: \"SYSTEM\", payload: \"Zone 2 room setpoint not loaded yet, try again\"}];\n}\nconst value = Number(msg.payload);\nif (!Number.isInteger(value) || value < 10 || value > 30) { return null; }\nif (value === global.get('TOP34_Z2_Heat_Request_Temp', \"file\")) { return null; }\nreturn [{topic: \"panasonic_heat_pump/commands/SetZ2HeatRequestTemperature\", payload: value, piomarManual: true}, null];",
         "outputs": 2,
         "timeout": 0,
         "noerr": 0,
@@ -91143,17 +91144,17 @@
         "libs": [],
         "wires": [
             [
-                "79d554824d972326"
+                "fceb0c4ab3995eb8"
             ],
             [
                 "d233c56ec779154b"
             ]
         ],
-        "id": "fe9f191e75b979b7",
+        "id": "785ebd3ba97a8b4f",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4800,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "trigger",
@@ -91172,14 +91173,14 @@
         "outputs": 1,
         "wires": [
             [
-                "fe9f191e75b979b7"
+                "785ebd3ba97a8b4f"
             ]
         ],
-        "id": "73580e960c601898",
+        "id": "96790c78697cd6fd",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4860,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "ui_numeric",
@@ -91199,16 +91200,16 @@
         "className": "",
         "wires": [
             [
-                "73580e960c601898"
+                "96790c78697cd6fd"
             ]
         ],
         "group": "26d9e6cf24507b4f",
         "order": 12,
-        "id": "b7bbd342171a9a17",
+        "id": "c1d97b66af732ee7",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4860,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
     },
     {
         "type": "link in",
@@ -91218,14 +91219,78 @@
         ],
         "wires": [
             [
-                "b7bbd342171a9a17"
+                "13ee3f2948e97418"
             ]
         ],
-        "id": "9d1f1650a9ef986e",
+        "id": "3e4b90ec8fc4eb0c",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4860,
-        "g": "e4c6a8c9dc70628e"
+        "g": "8c4810835ee4fc04"
+    },
+    {
+        "type": "function",
+        "name": "Load Z2 room setpoint",
+        "func": "const value = global.get('TOP34_Z2_Heat_Request_Temp', \"file\");\nif (!Number.isFinite(value)) { return null; }\nflow.set('piomar_z2_room_loaded', true);\nreturn {topic: \"z2_room_setpoint\", payload: value};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "wires": [
+            [
+                "c1d97b66af732ee7"
+            ]
+        ],
+        "id": "13ee3f2948e97418",
+        "z": "8c9d42231fd19d3c",
+        "x": 980,
+        "y": 4860,
+        "g": "8c4810835ee4fc04"
+    },
+    {
+        "type": "link in",
+        "name": "page opened (Z2 room setpoint)",
+        "links": [
+            "49ebac0412d87642"
+        ],
+        "wires": [
+            [
+                "13ee3f2948e97418"
+            ]
+        ],
+        "id": "43eb270a6ba0cb22",
+        "z": "8c9d42231fd19d3c",
+        "x": 200,
+        "y": 4920,
+        "g": "8c4810835ee4fc04"
+    },
+    {
+        "type": "inject",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "wires": [
+            [
+                "13ee3f2948e97418"
+            ]
+        ],
+        "id": "46778ea51b815eda",
+        "z": "8c9d42231fd19d3c",
+        "x": 460,
+        "y": 4920,
+        "g": "8c4810835ee4fc04"
     },
     {
         "id": "9edb394e313b9143",
@@ -91326,7 +91391,7 @@
         }
     },
     {
-        "id": "30612557214c4a85",
+        "id": "3748e0f21c43cf77",
         "type": "group",
         "z": "43c4ee3ee4757f3c",
         "name": "piomar custom",
@@ -91334,10 +91399,10 @@
             "label": true
         },
         "nodes": [
-            "481e1a2aa8a14468",
-            "187f824354df9e2c",
-            "5b965622adcc31bb",
-            "398078899514f099"
+            "31562545faf74157",
+            "6850df4ca3af8371",
+            "ab7e8145d6251ced",
+            "442f8c743cee5667"
         ],
         "x": 34,
         "y": 2300,
@@ -91345,7 +91410,7 @@
         "h": 120
     },
     {
-        "id": "e4c6a8c9dc70628e",
+        "id": "8c4810835ee4fc04",
         "type": "group",
         "z": "8c9d42231fd19d3c",
         "name": "piomar custom",
@@ -91353,33 +91418,36 @@
             "label": true
         },
         "nodes": [
-            "4c2996c64fc281da",
-            "24b45ba1512138c9",
-            "1b96b385f86ecca3",
-            "e99392eccc5ae83c",
-            "3a1d93fc35a2d90f",
-            "52f9b4edd6e8ff7a",
-            "7291398a583dc4e8",
-            "0574700da85c9997",
-            "a492dcb828761785",
-            "9623650fa086a5f2",
-            "2596088880e4b427",
-            "acc312c15c87ea11",
-            "c7ce3416e4b51b7f",
-            "66796e80065b99bc",
-            "9045234ea77f5b9f",
-            "f7d0299608e240dc",
-            "56f5f94d004976eb",
-            "a5a4b87c5e62f175",
-            "79d554824d972326",
-            "fe9f191e75b979b7",
-            "73580e960c601898",
-            "b7bbd342171a9a17",
-            "9d1f1650a9ef986e"
+            "ea7279d1b9296e5d",
+            "08bf514b91afdf78",
+            "40cacfbe82893709",
+            "971e244bc82e7f1b",
+            "210c351f543f8035",
+            "200323d31fb78fb6",
+            "9a9b167fc090b052",
+            "7bacaead95fa047e",
+            "0d5351a92c34c2c0",
+            "9fbb31bad550610c",
+            "e25399e122b76e92",
+            "cbb61cf86abf1b83",
+            "03c12ed0f1c29fbe",
+            "18d579a434553d86",
+            "0e1b0148208323c4",
+            "72f54cc05d171aa1",
+            "287a7e95071efdd2",
+            "aa094bd0b6c2a8ee",
+            "fceb0c4ab3995eb8",
+            "785ebd3ba97a8b4f",
+            "96790c78697cd6fd",
+            "c1d97b66af732ee7",
+            "3e4b90ec8fc4eb0c",
+            "13ee3f2948e97418",
+            "43eb270a6ba0cb22",
+            "46778ea51b815eda"
         ],
         "x": 34,
         "y": 4520,
         "w": 1092,
-        "h": 420
+        "h": 480
     }
 ]
