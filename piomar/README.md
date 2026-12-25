@@ -28,7 +28,7 @@ upstream anchor node is missing; on a new release, check the anchors it complain
 | 11 | "T_Zone_2 Input Selector" ignores TOP118 below -100 | -128 means no second room thermostat; upstream 26.5.1 used it as the zone 2 room temperature (the older selector had this check) |
 | 12 | "Import from Panasonic" writes `F_CCC.z1/z2.*` and reloads the CCC widgets | upstream still wrote the pre-CCC `war_*` names, so the import changed nothing |
 | 13 | "Room setpoint" for zone 2 in Settings > HEAT | upstream dropped the 24.x control. Zone 2 runs on the remote's room sensor (TOP112 = 2), so `SetZ2HeatRequestTemperature` is its room target. Only this control (and the retries of its value) passes the filter of 2b. The remote's own schedule still overwrites it at its next step |
-| 14 | `Water temp` and `Pump` in Home HEAT (zone 1 / zone 2), `Mixing valve` in zone 2 | `Z2_Valve_PID` is the controller's output to the valve (0 = closed, about 35 = fully open), shown as % of 35; it isn't a measured position. Zone 1 has no mixing valve, so `Z1_Valve_PID` means nothing there and isn't shown |
+| 14 | `OVERVIEW` card, first on Home: zone 1 and zone 2 side by side (water target, water, pump, mixing valve) and outlet, inlet, flow, compressor, outside, DHW tank | everything to compare fits one phone screen. `Z2_Valve_PID` is the controller's output to the valve (0 = closed, about 35 = fully open), shown as % of 35; it isn't a measured position. Zone 1 has no mixing valve, so `Z1_Valve_PID` means nothing there and isn't shown |
 
 Already upstream (dropped from the replay): `gte 0` on the Chart Energy switches, powerful mode
 logged when `> 0`, wider charts. Dropped as debug leftovers: `node.warn` in "Check operation

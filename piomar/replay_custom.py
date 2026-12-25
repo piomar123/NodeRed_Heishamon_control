@@ -52,12 +52,11 @@ def mqtt_in(tab, topic, wires, name=""):
 
 
 def ui_insert_after(group, after_label, node):
-    """Insert a dashboard widget after the widget with that label or node id (or at the end)."""
+    """Insert a dashboard widget after the widget labelled after_label (or at the end)."""
     members = sorted((n for n in flows if n.get("group") == group), key=lambda n: n.get("order", 0))
     pos = len(members)
     if after_label:
-        idx = [k for k, m in enumerate(members)
-               if after_label in (m.get("label") or m.get("name"), m["id"])]
+        idx = [k for k, m in enumerate(members) if (m.get("label") or m.get("name")) == after_label]
         if not idx:
             sys.exit(f"widget {after_label!r} not found in ui_group {group}")
         pos = idx[0] + 1
@@ -286,35 +285,78 @@ add(TAB_DASH, {"type": "inject", "name": "", "props": [{"p": "payload"}], "repea
                "once": True, "onceDelay": "1", "topic": "", "payload": "", "payloadType": "date",
                "wires": [[z2_load]]})
 
-# 14. Water temperature and pump state in both Home HEAT boxes, mixing valve in zone 2. Read only.
+# 14. "OVERVIEW" card, first on Home: both zones side by side plus the main pump values, so that
+#     they can be compared on a phone without scrolling. Read only.
 #     Z2_Valve_PID (TOP128) is the controller's output to the valve, 0 = closed .. 35 = fully open,
 #     not a measured position. Only zone 2 has a mixing valve: Z1_Valve_PID also changes, but zone 1
 #     water follows the main outlet whatever it says, so it isn't shown.
-def ui_format(name, func, widget):
-    return add(TAB_DASH, {"type": "function", "name": name, "func": func, "outputs": 1, "timeout": 0,
-                          "noerr": 0, "initialize": "", "finalize": "", "libs": [], "wires": [[widget]]})
+home = get("bf4af523ba16d457")["tab"]
+for g in flows:
+    if g["type"] == "ui_group" and g.get("tab") == home:
+        g["order"] += 1
+overview = {**get("bf4af523ba16d457"), "id": new_id(), "name": "OVERVIEW", "order": 1}
+flows.append(overview)
+N[overview["id"]] = overview
+card = add(TAB_DASH, {"type": "ui_template", "group": overview["id"], "name": "Overview", "order": 1,
+    "width": "6", "height": "5", "storeOutMessages": True, "fwdInMessages": True,
+    "resendOnRefresh": True, "templateScope": "local", "className": "", "wires": [[]],
+    "format": """<style>
+.pio-ov { width: 100%; font-size: 14px; line-height: 1.2; }
+.pio-ov table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.pio-ov td, .pio-ov th { padding: 4px 6px; text-align: right; white-space: nowrap; }
+.pio-ov th { font-weight: normal; opacity: .7; }
+.pio-ov td:first-child { text-align: left; width: 24%; }
+.pio-ov td + td { font-weight: bold; }
+.pio-ov .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 4px;
+                 border-top: 1px solid #888; margin-top: 6px; padding-top: 8px; text-align: center; }
+.pio-ov .tiles small { display: block; opacity: .7; }
+</style>
+<div class="pio-ov">
+<table>
+<tr><th></th><th>Zone 1</th><th>Zone 2</th></tr>
+<tr><td>Target</td><td>{{msg.payload.z1.target}}</td><td>{{msg.payload.z2.target}}</td></tr>
+<tr><td>Water</td><td>{{msg.payload.z1.water}}</td><td>{{msg.payload.z2.water}}</td></tr>
+<tr><td>Pump</td><td>{{msg.payload.z1.pump}}</td><td>{{msg.payload.z2.pump}}</td></tr>
+<tr><td>Mixing</td><td>no valve</td><td>{{msg.payload.z2.valve}}</td></tr>
+</table>
+<div class="tiles">
+<div><small>Outlet</small><b>{{msg.payload.outlet}}</b></div>
+<div><small>Inlet</small><b>{{msg.payload.inlet}}</b></div>
+<div><small>Flow</small><b>{{msg.payload.flow}}</b></div>
+<div><small>Compressor</small><b>{{msg.payload.freq}}</b></div>
+<div><small>Outside</small><b>{{msg.payload.outside}}</b></div>
+<div><small>DHW tank</small><b>{{msg.payload.dhw}}</b></div>
+</div>
+</div>"""})
+collect = add(TAB_DASH, {"type": "function", "name": "Overview values", "outputs": 1, "timeout": 0,
+    "noerr": 0, "initialize": "", "finalize": "", "libs": [], "wires": [[card]],
+    "func": """// keep the latest value of every topic, send the whole card each time
+const raw = context.get('raw') || {};
+const value = parseFloat(msg.payload);
+if (!Number.isFinite(value)) { return null; }
+raw[msg.topic.split('/').pop()] = value;
+context.set('raw', raw);
 
-
-for zone, grp, last in (("Z1", "1179fa790d2d89ca", "2f6dcfe431b67d95"),
-                        ("Z2", "623f5d089867807d", "a12d078fa519dd37")):
-    get(last)  # "Zn-Final water temp.", the last text row of the box
-    temp = add(TAB_DASH, ui_insert_after(grp, last, ui_text("Water temp")))
-    pump_row = add(TAB_DASH, ui_insert_after(grp, temp, dict(ui_text("Pump"), format="{{msg.payload}}")))
-    mqtt_in(TAB_DASH, f"panasonic_heat_pump/main/{zone}_Water_Temp", [temp], f"{zone}_Water_Temp")
-    pump_fmt = ui_format(f"{zone} pump On/Off", """const on = Number(msg.payload);
-if (on !== 0 && on !== 1) { return null; }
-msg.payload = on ? "On" : "Off";
-return msg;""", pump_row)
-    mqtt_in(TAB_DASH, f"panasonic_heat_pump/main/{zone}_Pump_State", [pump_fmt], f"{zone}_Pump_State")
-valve_row = add(TAB_DASH, ui_insert_after("623f5d089867807d", pump_row,
-                                          dict(ui_text("Mixing valve"), format="{{msg.payload}}")))
-valve_fmt = ui_format("Z2 mixing valve", """const FULLY_OPEN = 35;
-const raw = parseFloat(msg.payload);
-if (!Number.isFinite(raw) || raw < 0) { return null; } // -0.5 = no value in the packet
-const state = raw === 0 ? "closed" : raw >= FULLY_OPEN - 1 ? "open" : "mixing";
-msg.payload = `${Math.min(100, Math.round(raw / FULLY_OPEN * 100))} % · ${state}`;
-return msg;""", valve_row)
-mqtt_in(TAB_DASH, "panasonic_heat_pump/main/Z2_Valve_PID", [valve_fmt], "Z2_Valve_PID")
+const FULLY_OPEN = 35;
+const show = (name, unit) => raw[name] === undefined ? "–" : `${raw[name]}${unit}`;
+const pump = name => raw[name] === 1 ? "On" : raw[name] === 0 ? "Off" : "–";
+const valve = v => {
+    if (v === undefined || v < 0) { return "–"; } // -0.5 = no value in the packet
+    const state = v === 0 ? "closed" : v >= FULLY_OPEN - 1 ? "open" : "mixing";
+    return `${Math.min(100, Math.round(v / FULLY_OPEN * 100))} % ${state}`;
+};
+return {payload: {
+    z1: {target: show("Z1_Water_Target_Temp", " °C"), water: show("Z1_Water_Temp", " °C"), pump: pump("Z1_Pump_State")},
+    z2: {target: show("Z2_Water_Target_Temp", " °C"), water: show("Z2_Water_Temp", " °C"), pump: pump("Z2_Pump_State"),
+         valve: valve(raw.Z2_Valve_PID)},
+    outlet: show("Main_Outlet_Temp", " °C"), inlet: show("Main_Inlet_Temp", " °C"),
+    flow: show("Pump_Flow", " l/min"), freq: show("Compressor_Freq", " Hz"),
+    outside: show("Outside_Temp", " °C"), dhw: show("DHW_Temp", " °C")
+}};"""})
+for t in ("Z1_Water_Target_Temp", "Z2_Water_Target_Temp", "Z1_Water_Temp", "Z2_Water_Temp", "Z1_Pump_State",
+          "Z2_Pump_State", "Z2_Valve_PID", "Main_Outlet_Temp", "Main_Inlet_Temp", "Pump_Flow",
+          "Compressor_Freq", "Outside_Temp", "DHW_Temp"):
+    mqtt_in(TAB_DASH, f"panasonic_heat_pump/main/{t}", [collect], t)
 
 # 10. Dashboard theme (ui_base is not part of upstream exports)
 flows.append(live["9edb394e313b9143"])
