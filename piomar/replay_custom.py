@@ -289,7 +289,8 @@ add(TAB_DASH, {"type": "inject", "name": "", "props": [{"p": "payload"}], "repea
 #     they can be compared on a phone without scrolling. Read only.
 #     Z2_Valve_PID (TOP128) is the controller's output to the valve, 0 = closed .. 35 = fully open,
 #     not a measured position. Only zone 2 has a mixing valve: Z1_Valve_PID also changes, but zone 1
-#     water follows the main outlet whatever it says, so it isn't shown.
+#     water follows the main outlet whatever it says, so it isn't shown. Zone 2 room = the remote's
+#     sensor (TOP33) against its setpoint (TOP34); zone 1 has no such pair here.
 home = get("bf4af523ba16d457")["tab"]
 for g in flows:
     if g["type"] == "ui_group" and g.get("tab") == home:
@@ -305,8 +306,10 @@ card = add(TAB_DASH, {"type": "ui_template", "group": overview["id"], "name": "O
 .pio-ov table { width: 100%; border-collapse: collapse; table-layout: fixed; }
 .pio-ov td, .pio-ov th { padding: 4px 6px; text-align: right; white-space: nowrap; }
 .pio-ov th { font-weight: normal; opacity: .7; }
-.pio-ov td:first-child { text-align: left; width: 24%; }
+.pio-ov th:first-child { width: 32%; }
+.pio-ov td:first-child { text-align: left; }
 .pio-ov td + td { font-weight: bold; }
+.pio-ov td.off { font-weight: normal; opacity: .4; }
 .pio-ov .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 4px;
                  border-top: 1px solid #888; margin-top: 6px; padding-top: 8px; text-align: center; }
 .pio-ov .tiles small { display: block; opacity: .7; }
@@ -314,14 +317,16 @@ card = add(TAB_DASH, {"type": "ui_template", "group": overview["id"], "name": "O
 <div class="pio-ov">
 <table>
 <tr><th></th><th>Zone 1</th><th>Zone 2</th></tr>
-<tr><td>Target</td><td>{{msg.payload.z1.target}}</td><td>{{msg.payload.z2.target}}</td></tr>
+<tr><td>Room target</td><td class="off">–</td><td>{{msg.payload.z2.roomTarget}}</td></tr>
+<tr><td>Room</td><td class="off">–</td><td>{{msg.payload.z2.room}}</td></tr>
+<tr><td>Water target</td><td>{{msg.payload.z1.target}}</td><td>{{msg.payload.z2.target}}</td></tr>
 <tr><td>Water</td><td>{{msg.payload.z1.water}}</td><td>{{msg.payload.z2.water}}</td></tr>
-<tr><td>Pump</td><td>{{msg.payload.z1.pump}}</td><td>{{msg.payload.z2.pump}}</td></tr>
-<tr><td>Mixing</td><td>no valve</td><td>{{msg.payload.z2.valve}}</td></tr>
+<tr><td>Pump</td><td ng-class="{off: msg.payload.z1.pump === 'Off'}">{{msg.payload.z1.pump}}</td><td ng-class="{off: msg.payload.z2.pump === 'Off'}">{{msg.payload.z2.pump}}</td></tr>
+<tr><td>Mixing</td><td class="off">no valve</td><td>{{msg.payload.z2.valve}}</td></tr>
 </table>
 <div class="tiles">
-<div><small>Outlet</small><b>{{msg.payload.outlet}}</b></div>
 <div><small>Inlet</small><b>{{msg.payload.inlet}}</b></div>
+<div><small>Outlet</small><b>{{msg.payload.outlet}}</b></div>
 <div><small>Flow</small><b>{{msg.payload.flow}}</b></div>
 <div><small>Compressor</small><b>{{msg.payload.freq}}</b></div>
 <div><small>Outside</small><b>{{msg.payload.outside}}</b></div>
@@ -342,20 +347,20 @@ const show = (name, unit) => raw[name] === undefined ? "–" : `${raw[name]}${un
 const pump = name => raw[name] === 1 ? "On" : raw[name] === 0 ? "Off" : "–";
 const valve = v => {
     if (v === undefined || v < 0) { return "–"; } // -0.5 = no value in the packet
-    const state = v === 0 ? "closed" : v >= FULLY_OPEN - 1 ? "open" : "mixing";
-    return `${Math.min(100, Math.round(v / FULLY_OPEN * 100))} % ${state}`;
+    const state = v === 0 ? "closed" : v >= FULLY_OPEN - 1 ? "open" : "";
+    return `${Math.min(100, Math.round(v / FULLY_OPEN * 100))} % ${state}`.trim();
 };
 return {payload: {
     z1: {target: show("Z1_Water_Target_Temp", " °C"), water: show("Z1_Water_Temp", " °C"), pump: pump("Z1_Pump_State")},
     z2: {target: show("Z2_Water_Target_Temp", " °C"), water: show("Z2_Water_Temp", " °C"), pump: pump("Z2_Pump_State"),
-         valve: valve(raw.Z2_Valve_PID)},
+         valve: valve(raw.Z2_Valve_PID), roomTarget: show("Z2_Heat_Request_Temp", " °C"), room: show("Room_Thermostat_Temp", " °C")},
     outlet: show("Main_Outlet_Temp", " °C"), inlet: show("Main_Inlet_Temp", " °C"),
     flow: show("Pump_Flow", " l/min"), freq: show("Compressor_Freq", " Hz"),
     outside: show("Outside_Temp", " °C"), dhw: show("DHW_Temp", " °C")
 }};"""})
 for t in ("Z1_Water_Target_Temp", "Z2_Water_Target_Temp", "Z1_Water_Temp", "Z2_Water_Temp", "Z1_Pump_State",
           "Z2_Pump_State", "Z2_Valve_PID", "Main_Outlet_Temp", "Main_Inlet_Temp", "Pump_Flow",
-          "Compressor_Freq", "Outside_Temp", "DHW_Temp"):
+          "Compressor_Freq", "Outside_Temp", "DHW_Temp", "Z2_Heat_Request_Temp", "Room_Thermostat_Temp"):
     mqtt_in(TAB_DASH, f"panasonic_heat_pump/main/{t}", [collect], t)
 
 # 10. Dashboard theme (ui_base is not part of upstream exports)
