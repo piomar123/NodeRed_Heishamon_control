@@ -328,11 +328,12 @@ card = add(TAB_DASH, {"type": "ui_template", "group": overview["id"], "name": "O
 <div><small>Inlet</small><b>{{msg.payload.inlet}}</b></div>
 <div><small>Outlet</small><b>{{msg.payload.outlet}}</b></div>
 <div><small>Flow</small><b>{{msg.payload.flow}}</b></div>
-<div><small>Compressor</small><b>{{msg.payload.freq}}</b></div>
+<div><small>Compressor</small><b ng-style="{color: msg.payload.freqColor}">{{msg.payload.freq}}</b></div>
 <div><small>Outside</small><b>{{msg.payload.outside}}</b></div>
 <div><small>DHW tank</small><b>{{msg.payload.dhw}}</b></div>
 </div>
 </div>"""})
+hz = get("91fcc102b422de3b")  # Frequency gauge: same colour bands (its red is too dark for small text)
 collect = add(TAB_DASH, {"type": "function", "name": "Overview values", "outputs": 1, "timeout": 0,
     "noerr": 0, "initialize": "", "finalize": "", "libs": [], "wires": [[card]],
     "func": """// keep the latest value of every topic, send the whole card each time
@@ -350,14 +351,15 @@ const valve = v => {
     const state = v === 0 ? "closed" : v >= FULLY_OPEN - 1 ? "open" : "";
     return `${Math.min(100, Math.round(v / FULLY_OPEN * 100))} % ${state}`.trim();
 };
+const hzColor = v => !v ? "#888" : v <= HZ_GREEN ? "#00b500" : v <= HZ_YELLOW ? "#e6e600" : "#f25555";
 return {payload: {
     z1: {target: show("Z1_Water_Target_Temp", " °C"), water: show("Z1_Water_Temp", " °C"), pump: pump("Z1_Pump_State")},
     z2: {target: show("Z2_Water_Target_Temp", " °C"), water: show("Z2_Water_Temp", " °C"), pump: pump("Z2_Pump_State"),
          valve: valve(raw.Z2_Valve_PID), roomTarget: show("Z2_Heat_Request_Temp", " °C"), room: show("Room_Thermostat_Temp", " °C")},
     outlet: show("Main_Outlet_Temp", " °C"), inlet: show("Main_Inlet_Temp", " °C"),
-    flow: show("Pump_Flow", " l/min"), freq: show("Compressor_Freq", " Hz"),
+    flow: show("Pump_Flow", " l/min"), freq: show("Compressor_Freq", " Hz"), freqColor: hzColor(raw.Compressor_Freq),
     outside: show("Outside_Temp", " °C"), dhw: show("DHW_Temp", " °C")
-}};"""})
+}};""".replace("HZ_GREEN", str(float(hz["seg1"]))).replace("HZ_YELLOW", str(float(hz["seg2"])))})
 for t in ("Z1_Water_Target_Temp", "Z2_Water_Target_Temp", "Z1_Water_Temp", "Z2_Water_Temp", "Z1_Pump_State",
           "Z2_Pump_State", "Z2_Valve_PID", "Main_Outlet_Temp", "Main_Inlet_Temp", "Pump_Flow",
           "Compressor_Freq", "Outside_Temp", "DHW_Temp", "Z2_Heat_Request_Temp", "Room_Thermostat_Temp"):
