@@ -7384,7 +7384,7 @@
             "de7c5c2916599040",
             "b7556729d886d04c",
             "ef67705f79094d57",
-            "210c351f543f8035"
+            "1fd5ba00176f84f0"
         ],
         "x": 1350,
         "y": 2380,
@@ -7751,7 +7751,7 @@
         "y": 2440,
         "wires": [
             [
-                "ea7279d1b9296e5d"
+                "953813aebacc0ee4"
             ]
         ]
     },
@@ -17751,7 +17751,7 @@
         "wires": [
             [
                 "4b0bb57d44bd8bb1",
-                "9fbb31bad550610c"
+                "2598fbd02bb6bd90"
             ]
         ]
     },
@@ -17800,7 +17800,7 @@
         "wires": [
             [
                 "b4d652a4c0313e8a",
-                "03c12ed0f1c29fbe"
+                "c04357ac1cfa5172"
             ]
         ]
     },
@@ -38222,7 +38222,7 @@
             "523f5df80a888723",
             "6a7fa8b57f2d9800",
             "8627726ba882e493",
-            "e25399e122b76e92"
+            "d4fb1c39056766e4"
         ],
         "x": 1525,
         "y": 3180,
@@ -39603,7 +39603,7 @@
             "05c67c5f7508a04d",
             "2347fd7ebf82b618",
             "523f5df80a888723",
-            "18d579a434553d86"
+            "312ef9d4b98e6af5"
         ],
         "x": 1525,
         "y": 3240,
@@ -45402,7 +45402,7 @@
         "name": "link out 88",
         "mode": "link",
         "links": [
-            "3e4b90ec8fc4eb0c"
+            "32ae6e194e4d02ce"
         ],
         "x": 1515,
         "y": 3440,
@@ -52008,7 +52008,7 @@
         "y": 1040,
         "wires": [
             [
-                "31562545faf74157"
+                "9936a8165d8c5b85"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -52858,7 +52858,7 @@
         "y": 1160,
         "wires": [
             [
-                "ab7e8145d6251ced"
+                "125e1088ca0a356a"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53015,7 +53015,7 @@
         "y": 1100,
         "wires": [
             [
-                "6850df4ca3af8371"
+                "97bf3f5bf989ad59"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53460,7 +53460,7 @@
             "7a69672de5ef63dc",
             "1198aff12514253c",
             "880307044a34f772",
-            "fceb0c4ab3995eb8"
+            "9361dfecda83715c"
         ],
         "x": 1490,
         "y": 1680,
@@ -53640,7 +53640,7 @@
         "y": 1680,
         "wires": [
             [
-                "442f8c743cee5667"
+                "c13ae6365984fa43"
             ],
             []
         ]
@@ -82710,7 +82710,7 @@
             "901c1c1dfbe65b3b",
             "b5936f69e6b31d58",
             "bb3079717b437055",
-            "43eb270a6ba0cb22"
+            "1737743c17e958ae"
         ],
         "x": 1035,
         "y": 100,
@@ -90623,11 +90623,11 @@
                 "9dc404968dc9524f"
             ]
         ],
-        "id": "31562545faf74157",
+        "id": "9936a8165d8c5b85",
         "z": "43c4ee3ee4757f3c",
         "x": 200,
         "y": 2340,
-        "g": "3748e0f21c43cf77"
+        "g": "d7d02d1c42e72a22"
     },
     {
         "type": "function",
@@ -90644,11 +90644,11 @@
                 "fd8bde63ad7a06e0"
             ]
         ],
-        "id": "6850df4ca3af8371",
+        "id": "97bf3f5bf989ad59",
         "z": "43c4ee3ee4757f3c",
         "x": 460,
         "y": 2340,
-        "g": "3748e0f21c43cf77"
+        "g": "d7d02d1c42e72a22"
     },
     {
         "type": "function",
@@ -90666,11 +90666,11 @@
                 "a417c431a7b40824"
             ]
         ],
-        "id": "ab7e8145d6251ced",
+        "id": "125e1088ca0a356a",
         "z": "43c4ee3ee4757f3c",
         "x": 720,
         "y": 2340,
-        "g": "3748e0f21c43cf77"
+        "g": "d7d02d1c42e72a22"
     },
     {
         "type": "function",
@@ -90687,11 +90687,11 @@
                 "dece019c79a07993"
             ]
         ],
-        "id": "442f8c743cee5667",
+        "id": "c13ae6365984fa43",
         "z": "43c4ee3ee4757f3c",
         "x": 980,
         "y": 2340,
-        "g": "3748e0f21c43cf77"
+        "g": "d7d02d1c42e72a22"
     },
     {
         "type": "switch",
@@ -90714,11 +90714,11 @@
                 "12df328367013dd2"
             ]
         ],
-        "id": "ea7279d1b9296e5d",
+        "id": "953813aebacc0ee4",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4560,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "change",
@@ -90744,11 +90744,11 @@
                 "tot": "str"
             }
         ],
-        "id": "08bf514b91afdf78",
+        "id": "c0873be53563a3d6",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4560,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "rbe",
@@ -90762,14 +90762,14 @@
         "topi": "topic",
         "wires": [
             [
-                "08bf514b91afdf78"
+                "c0873be53563a3d6"
             ]
         ],
-        "id": "40cacfbe82893709",
+        "id": "d02198f11f0ebd0c",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4560,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "mqtt in",
@@ -90784,14 +90784,14 @@
         "inputs": 0,
         "wires": [
             [
-                "40cacfbe82893709"
+                "d02198f11f0ebd0c"
             ]
         ],
-        "id": "971e244bc82e7f1b",
+        "id": "3e13d1a0bcc7d4be",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4560,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link out",
@@ -90801,11 +90801,11 @@
             "031e62b0bf3df7d7"
         ],
         "wires": [],
-        "id": "210c351f543f8035",
+        "id": "1fd5ba00176f84f0",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4620,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "change",
@@ -90817,7 +90817,7 @@
         "reg": false,
         "wires": [
             [
-                "210c351f543f8035"
+                "1fd5ba00176f84f0"
             ]
         ],
         "rules": [
@@ -90831,11 +90831,11 @@
                 "tot": "str"
             }
         ],
-        "id": "200323d31fb78fb6",
+        "id": "c22dfb5c0af4075d",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4620,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "rbe",
@@ -90849,14 +90849,14 @@
         "topi": "topic",
         "wires": [
             [
-                "200323d31fb78fb6"
+                "c22dfb5c0af4075d"
             ]
         ],
-        "id": "9a9b167fc090b052",
+        "id": "1738b34313157a2a",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4620,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "mqtt in",
@@ -90871,14 +90871,14 @@
         "inputs": 0,
         "wires": [
             [
-                "9a9b167fc090b052"
+                "1738b34313157a2a"
             ]
         ],
-        "id": "7bacaead95fa047e",
+        "id": "e8c6cc49a6f6b93d",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4620,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_gauge",
@@ -90902,12 +90902,12 @@
         "className": "",
         "wires": [],
         "group": "1179fa790d2d89ca",
-        "order": 18,
-        "id": "0d5351a92c34c2c0",
+        "order": 20,
+        "id": "3835dd3711a24679",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4680,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_gauge",
@@ -90931,12 +90931,12 @@
         "className": "",
         "wires": [],
         "group": "1179fa790d2d89ca",
-        "order": 19,
-        "id": "9fbb31bad550610c",
+        "order": 21,
+        "id": "2598fbd02bb6bd90",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4680,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link in",
@@ -90946,14 +90946,14 @@
         ],
         "wires": [
             [
-                "0d5351a92c34c2c0"
+                "3835dd3711a24679"
             ]
         ],
-        "id": "e25399e122b76e92",
+        "id": "d4fb1c39056766e4",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4680,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_gauge",
@@ -90978,11 +90978,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 16,
-        "id": "cbb61cf86abf1b83",
+        "id": "1b1827ca28e2270b",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4680,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_gauge",
@@ -91007,11 +91007,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 17,
-        "id": "03c12ed0f1c29fbe",
+        "id": "c04357ac1cfa5172",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4740,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link in",
@@ -91021,14 +91021,14 @@
         ],
         "wires": [
             [
-                "cbb61cf86abf1b83"
+                "1b1827ca28e2270b"
             ]
         ],
-        "id": "18d579a434553d86",
+        "id": "312ef9d4b98e6af5",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4740,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_text",
@@ -91046,11 +91046,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 7,
-        "id": "0e1b0148208323c4",
+        "id": "0b07b003e0912672",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4740,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "mqtt in",
@@ -91065,14 +91065,14 @@
         "inputs": 0,
         "wires": [
             [
-                "0e1b0148208323c4"
+                "0b07b003e0912672"
             ]
         ],
-        "id": "72f54cc05d171aa1",
+        "id": "0113122fac90b196",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4740,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_text",
@@ -91090,11 +91090,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 11,
-        "id": "287a7e95071efdd2",
+        "id": "4ef60db42c420bde",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4800,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "mqtt in",
@@ -91109,14 +91109,14 @@
         "inputs": 0,
         "wires": [
             [
-                "287a7e95071efdd2"
+                "4ef60db42c420bde"
             ]
         ],
-        "id": "aa094bd0b6c2a8ee",
+        "id": "a905605acfe449b1",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4800,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link out",
@@ -91126,11 +91126,11 @@
             "8b3d729fe630c248"
         ],
         "wires": [],
-        "id": "fceb0c4ab3995eb8",
+        "id": "9361dfecda83715c",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4800,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "function",
@@ -91144,17 +91144,17 @@
         "libs": [],
         "wires": [
             [
-                "fceb0c4ab3995eb8"
+                "9361dfecda83715c"
             ],
             [
                 "d233c56ec779154b"
             ]
         ],
-        "id": "785ebd3ba97a8b4f",
+        "id": "32b24a377d7681d2",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4800,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "trigger",
@@ -91173,14 +91173,14 @@
         "outputs": 1,
         "wires": [
             [
-                "785ebd3ba97a8b4f"
+                "32b24a377d7681d2"
             ]
         ],
-        "id": "96790c78697cd6fd",
+        "id": "e496e2b9c2264630",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4860,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "ui_numeric",
@@ -91200,16 +91200,16 @@
         "className": "",
         "wires": [
             [
-                "96790c78697cd6fd"
+                "e496e2b9c2264630"
             ]
         ],
         "group": "26d9e6cf24507b4f",
         "order": 12,
-        "id": "c1d97b66af732ee7",
+        "id": "80d52de510184fd1",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4860,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link in",
@@ -91219,14 +91219,14 @@
         ],
         "wires": [
             [
-                "13ee3f2948e97418"
+                "464c59f94ff2037e"
             ]
         ],
-        "id": "3e4b90ec8fc4eb0c",
+        "id": "32ae6e194e4d02ce",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4860,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "function",
@@ -91240,14 +91240,14 @@
         "libs": [],
         "wires": [
             [
-                "c1d97b66af732ee7"
+                "80d52de510184fd1"
             ]
         ],
-        "id": "13ee3f2948e97418",
+        "id": "464c59f94ff2037e",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4860,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "link in",
@@ -91257,14 +91257,14 @@
         ],
         "wires": [
             [
-                "13ee3f2948e97418"
+                "464c59f94ff2037e"
             ]
         ],
-        "id": "43eb270a6ba0cb22",
+        "id": "1737743c17e958ae",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4920,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
     },
     {
         "type": "inject",
@@ -91283,14 +91283,297 @@
         "payloadType": "date",
         "wires": [
             [
-                "13ee3f2948e97418"
+                "464c59f94ff2037e"
             ]
         ],
-        "id": "46778ea51b815eda",
+        "id": "d6a5caa5f753173f",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4920,
-        "g": "8c4810835ee4fc04"
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Water temp",
+        "label": "Water temp",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "1179fa790d2d89ca",
+        "order": 18,
+        "id": "43de973019503e91",
+        "z": "8c9d42231fd19d3c",
+        "x": 720,
+        "y": 4920,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Pump",
+        "label": "Pump",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "1179fa790d2d89ca",
+        "order": 19,
+        "id": "3fa59399a93508df",
+        "z": "8c9d42231fd19d3c",
+        "x": 980,
+        "y": 4920,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Z1_Water_Temp",
+        "topic": "panasonic_heat_pump/main/Z1_Water_Temp",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "43de973019503e91"
+            ]
+        ],
+        "id": "adc632d154ae1501",
+        "z": "8c9d42231fd19d3c",
+        "x": 200,
+        "y": 4980,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "function",
+        "name": "Z1 pump On/Off",
+        "func": "const on = Number(msg.payload);\nif (on !== 0 && on !== 1) { return null; }\nmsg.payload = on ? \"On\" : \"Off\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "wires": [
+            [
+                "3fa59399a93508df"
+            ]
+        ],
+        "id": "eae3176d36a26a07",
+        "z": "8c9d42231fd19d3c",
+        "x": 460,
+        "y": 4980,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Z1_Pump_State",
+        "topic": "panasonic_heat_pump/main/Z1_Pump_State",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "eae3176d36a26a07"
+            ]
+        ],
+        "id": "28e28218b017beb0",
+        "z": "8c9d42231fd19d3c",
+        "x": 720,
+        "y": 4980,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Water temp",
+        "label": "Water temp",
+        "format": "{{msg.payload}} °C",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "623f5d089867807d",
+        "order": 18,
+        "id": "ec011fc0afb6aa67",
+        "z": "8c9d42231fd19d3c",
+        "x": 980,
+        "y": 4980,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Pump",
+        "label": "Pump",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "623f5d089867807d",
+        "order": 19,
+        "id": "2faeb53c2b114f3b",
+        "z": "8c9d42231fd19d3c",
+        "x": 200,
+        "y": 5040,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Z2_Water_Temp",
+        "topic": "panasonic_heat_pump/main/Z2_Water_Temp",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "ec011fc0afb6aa67"
+            ]
+        ],
+        "id": "79db98a8787749fd",
+        "z": "8c9d42231fd19d3c",
+        "x": 460,
+        "y": 5040,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "function",
+        "name": "Z2 pump On/Off",
+        "func": "const on = Number(msg.payload);\nif (on !== 0 && on !== 1) { return null; }\nmsg.payload = on ? \"On\" : \"Off\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "wires": [
+            [
+                "2faeb53c2b114f3b"
+            ]
+        ],
+        "id": "02ed1cfd63d8976f",
+        "z": "8c9d42231fd19d3c",
+        "x": 720,
+        "y": 5040,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Z2_Pump_State",
+        "topic": "panasonic_heat_pump/main/Z2_Pump_State",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "02ed1cfd63d8976f"
+            ]
+        ],
+        "id": "0529c776011f24ff",
+        "z": "8c9d42231fd19d3c",
+        "x": 980,
+        "y": 5040,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Mixing valve",
+        "label": "Mixing valve",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "623f5d089867807d",
+        "order": 20,
+        "id": "235c14e6f70654e5",
+        "z": "8c9d42231fd19d3c",
+        "x": 200,
+        "y": 5100,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "function",
+        "name": "Z2 mixing valve",
+        "func": "const FULLY_OPEN = 35;\nconst raw = parseFloat(msg.payload);\nif (!Number.isFinite(raw) || raw < 0) { return null; } // -0.5 = no value in the packet\nconst state = raw === 0 ? \"closed\" : raw >= FULLY_OPEN - 1 ? \"open\" : \"mixing\";\nmsg.payload = `${Math.min(100, Math.round(raw / FULLY_OPEN * 100))} % · ${state}`;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "wires": [
+            [
+                "235c14e6f70654e5"
+            ]
+        ],
+        "id": "445113fe1e046a05",
+        "z": "8c9d42231fd19d3c",
+        "x": 460,
+        "y": 5100,
+        "g": "2ddbb49f4b23c221"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Z2_Valve_PID",
+        "topic": "panasonic_heat_pump/main/Z2_Valve_PID",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "445113fe1e046a05"
+            ]
+        ],
+        "id": "d1e04e31b765f81c",
+        "z": "8c9d42231fd19d3c",
+        "x": 720,
+        "y": 5100,
+        "g": "2ddbb49f4b23c221"
     },
     {
         "id": "9edb394e313b9143",
@@ -91391,7 +91674,7 @@
         }
     },
     {
-        "id": "3748e0f21c43cf77",
+        "id": "d7d02d1c42e72a22",
         "type": "group",
         "z": "43c4ee3ee4757f3c",
         "name": "piomar custom",
@@ -91399,10 +91682,10 @@
             "label": true
         },
         "nodes": [
-            "31562545faf74157",
-            "6850df4ca3af8371",
-            "ab7e8145d6251ced",
-            "442f8c743cee5667"
+            "9936a8165d8c5b85",
+            "97bf3f5bf989ad59",
+            "125e1088ca0a356a",
+            "c13ae6365984fa43"
         ],
         "x": 34,
         "y": 2300,
@@ -91410,7 +91693,7 @@
         "h": 120
     },
     {
-        "id": "8c4810835ee4fc04",
+        "id": "2ddbb49f4b23c221",
         "type": "group",
         "z": "8c9d42231fd19d3c",
         "name": "piomar custom",
@@ -91418,36 +91701,49 @@
             "label": true
         },
         "nodes": [
-            "ea7279d1b9296e5d",
-            "08bf514b91afdf78",
-            "40cacfbe82893709",
-            "971e244bc82e7f1b",
-            "210c351f543f8035",
-            "200323d31fb78fb6",
-            "9a9b167fc090b052",
-            "7bacaead95fa047e",
-            "0d5351a92c34c2c0",
-            "9fbb31bad550610c",
-            "e25399e122b76e92",
-            "cbb61cf86abf1b83",
-            "03c12ed0f1c29fbe",
-            "18d579a434553d86",
-            "0e1b0148208323c4",
-            "72f54cc05d171aa1",
-            "287a7e95071efdd2",
-            "aa094bd0b6c2a8ee",
-            "fceb0c4ab3995eb8",
-            "785ebd3ba97a8b4f",
-            "96790c78697cd6fd",
-            "c1d97b66af732ee7",
-            "3e4b90ec8fc4eb0c",
-            "13ee3f2948e97418",
-            "43eb270a6ba0cb22",
-            "46778ea51b815eda"
+            "953813aebacc0ee4",
+            "c0873be53563a3d6",
+            "d02198f11f0ebd0c",
+            "3e13d1a0bcc7d4be",
+            "1fd5ba00176f84f0",
+            "c22dfb5c0af4075d",
+            "1738b34313157a2a",
+            "e8c6cc49a6f6b93d",
+            "3835dd3711a24679",
+            "2598fbd02bb6bd90",
+            "d4fb1c39056766e4",
+            "1b1827ca28e2270b",
+            "c04357ac1cfa5172",
+            "312ef9d4b98e6af5",
+            "0b07b003e0912672",
+            "0113122fac90b196",
+            "4ef60db42c420bde",
+            "a905605acfe449b1",
+            "9361dfecda83715c",
+            "32b24a377d7681d2",
+            "e496e2b9c2264630",
+            "80d52de510184fd1",
+            "32ae6e194e4d02ce",
+            "464c59f94ff2037e",
+            "1737743c17e958ae",
+            "d6a5caa5f753173f",
+            "43de973019503e91",
+            "3fa59399a93508df",
+            "adc632d154ae1501",
+            "eae3176d36a26a07",
+            "28e28218b017beb0",
+            "ec011fc0afb6aa67",
+            "2faeb53c2b114f3b",
+            "79db98a8787749fd",
+            "02ed1cfd63d8976f",
+            "0529c776011f24ff",
+            "235c14e6f70654e5",
+            "445113fe1e046a05",
+            "d1e04e31b765f81c"
         ],
         "x": 34,
         "y": 4520,
         "w": 1092,
-        "h": 480
+        "h": 660
     }
 ]
