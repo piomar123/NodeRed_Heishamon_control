@@ -2017,7 +2017,7 @@
         "label": "Softstart (experimental)",
         "tooltip": "",
         "group": "bf4af523ba16d457",
-        "order": 27,
+        "order": 28,
         "width": 1,
         "height": 1,
         "passthru": true,
@@ -3299,7 +3299,7 @@
         "z": "8c9d42231fd19d3c",
         "g": "4d3178806b1f0577",
         "group": "bf4af523ba16d457",
-        "order": 29,
+        "order": 30,
         "width": 2,
         "height": 1,
         "name": "Home - Current correction (SS)",
@@ -3911,7 +3911,7 @@
         "z": "8c9d42231fd19d3c",
         "g": "4d3178806b1f0577",
         "group": "bf4af523ba16d457",
-        "order": 28,
+        "order": 29,
         "width": 3,
         "height": 1,
         "name": "SoftStart txt",
@@ -4067,7 +4067,7 @@
         "z": "8c9d42231fd19d3c",
         "g": "5ab5ca67951ca4de",
         "group": "bf4af523ba16d457",
-        "order": 17,
+        "order": 18,
         "width": 6,
         "height": 1,
         "name": "Fan1",
@@ -7384,7 +7384,7 @@
             "de7c5c2916599040",
             "b7556729d886d04c",
             "ef67705f79094d57",
-            "da3a2dc47684d057"
+            "cc8ea5221c6f9555"
         ],
         "x": 1350,
         "y": 2380,
@@ -7751,7 +7751,7 @@
         "y": 2440,
         "wires": [
             [
-                "049a0188b77f0dbf"
+                "7a545e8ba97fcd83"
             ]
         ]
     },
@@ -17751,7 +17751,7 @@
         "wires": [
             [
                 "4b0bb57d44bd8bb1",
-                "a0648c6e8bcbcc16"
+                "7e02676fbf2368fb"
             ]
         ]
     },
@@ -17800,7 +17800,7 @@
         "wires": [
             [
                 "b4d652a4c0313e8a",
-                "01d04f06b5aeab3d"
+                "c0b5c9fe7ac9f079"
             ]
         ]
     },
@@ -18220,7 +18220,7 @@
         "z": "8c9d42231fd19d3c",
         "g": "5ab5ca67951ca4de",
         "group": "bf4af523ba16d457",
-        "order": 20,
+        "order": 21,
         "width": 2,
         "height": 1,
         "name": "Internal heater",
@@ -18844,7 +18844,7 @@
         "z": "8c9d42231fd19d3c",
         "g": "5ab5ca67951ca4de",
         "group": "bf4af523ba16d457",
-        "order": 19,
+        "order": 20,
         "width": 4,
         "height": 1,
         "name": "",
@@ -23307,7 +23307,7 @@
         "g": "5ab5ca67951ca4de",
         "group": "bf4af523ba16d457",
         "name": "Line - HeatPump",
-        "order": 23,
+        "order": 24,
         "width": 6,
         "height": 1,
         "format": "<html>\n <!--box-shadow: (left) -5px (top) -5px (blur) 5px (spread)5px (color)#888;-->\n<head>\n<hr style=\n    \"border-top: 1px solid #a39d99;\n    border-width: 0px 0px 0;\n    width: 100%;\n    margin-left: auto;\n    margin-right: auto;\n    height: 0px;\n    margin-top: 0;\n    border-bottom: 1px solid #a39d99;\n    box-shadow: 0 0 3px #a39d99\";\n\t>\n<left>Custom functions (Multi-Zone)</left> \n</html>\n",
@@ -38222,7 +38222,7 @@
             "523f5df80a888723",
             "6a7fa8b57f2d9800",
             "8627726ba882e493",
-            "ba52f2ed23be3194"
+            "9f1eebd658730e7d"
         ],
         "x": 1525,
         "y": 3180,
@@ -39287,7 +39287,7 @@
         "z": "a938de76db0b71f6",
         "g": "b37318d1b7f66e33",
         "group": "bf4af523ba16d457",
-        "order": 26,
+        "order": 27,
         "width": 2,
         "height": 1,
         "name": "nightreduction read",
@@ -39309,7 +39309,7 @@
         "z": "a938de76db0b71f6",
         "g": "b37318d1b7f66e33",
         "group": "bf4af523ba16d457",
-        "order": 25,
+        "order": 26,
         "width": 3,
         "height": 1,
         "name": "text nightreduction",
@@ -39334,7 +39334,7 @@
         "label": "",
         "tooltip": "",
         "group": "bf4af523ba16d457",
-        "order": 24,
+        "order": 25,
         "width": 1,
         "height": 1,
         "passthru": true,
@@ -39603,7 +39603,7 @@
             "05c67c5f7508a04d",
             "2347fd7ebf82b618",
             "523f5df80a888723",
-            "91449396628b2a5b"
+            "94bb00b6c6c0fb43"
         ],
         "x": 1525,
         "y": 3240,
@@ -45402,7 +45402,7 @@
         "name": "link out 88",
         "mode": "link",
         "links": [
-            "a3675b9cfc6ee639"
+            "8e5854147e75b134"
         ],
         "x": 1515,
         "y": 3440,
@@ -52008,7 +52008,7 @@
         "y": 1040,
         "wires": [
             [
-                "83f6690f9f661b4d"
+                "3c9baf99eef6e042"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -52858,7 +52858,7 @@
         "y": 1160,
         "wires": [
             [
-                "d2e9a435014f21a7"
+                "e4b0f5dc8e8464bf"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53015,7 +53015,7 @@
         "y": 1100,
         "wires": [
             [
-                "41c41da101603aee"
+                "059c404a0b7fd336"
             ],
             [
                 "7ddd3f5d8f76897e"
@@ -53460,7 +53460,7 @@
             "7a69672de5ef63dc",
             "1198aff12514253c",
             "880307044a34f772",
-            "b17d676599926b20"
+            "99fd87ce315dfe9a"
         ],
         "x": 1490,
         "y": 1680,
@@ -53640,7 +53640,7 @@
         "y": 1680,
         "wires": [
             [
-                "e4b2bc98ebba0a9f"
+                "c5ed87257945d19a"
             ],
             []
         ]
@@ -82710,7 +82710,7 @@
             "901c1c1dfbe65b3b",
             "b5936f69e6b31d58",
             "bb3079717b437055",
-            "227816889686df28"
+            "a205eed2f27778e7"
         ],
         "x": 1035,
         "y": 100,
@@ -89570,7 +89570,7 @@
         "type": "ui_text",
         "z": "5a55a344dd8be7c2",
         "group": "bf4af523ba16d457",
-        "order": 22,
+        "order": 23,
         "width": 2,
         "height": 1,
         "name": "External heater",
@@ -89631,7 +89631,7 @@
         "type": "ui_text",
         "z": "5a55a344dd8be7c2",
         "group": "bf4af523ba16d457",
-        "order": 21,
+        "order": 22,
         "width": 4,
         "height": 1,
         "name": "",
@@ -89660,7 +89660,7 @@
         "type": "ui_text",
         "z": "93b97fc6c177ccf5",
         "group": "bf4af523ba16d457",
-        "order": 18,
+        "order": 19,
         "width": 6,
         "height": 1,
         "name": "Fan2",
@@ -90623,11 +90623,11 @@
                 "9dc404968dc9524f"
             ]
         ],
-        "id": "83f6690f9f661b4d",
+        "id": "3c9baf99eef6e042",
         "z": "43c4ee3ee4757f3c",
         "x": 200,
         "y": 2340,
-        "g": "21a0eff6478f40ec"
+        "g": "068394431a6d7ef2"
     },
     {
         "type": "function",
@@ -90644,11 +90644,11 @@
                 "fd8bde63ad7a06e0"
             ]
         ],
-        "id": "41c41da101603aee",
+        "id": "059c404a0b7fd336",
         "z": "43c4ee3ee4757f3c",
         "x": 460,
         "y": 2340,
-        "g": "21a0eff6478f40ec"
+        "g": "068394431a6d7ef2"
     },
     {
         "type": "function",
@@ -90666,11 +90666,11 @@
                 "a417c431a7b40824"
             ]
         ],
-        "id": "d2e9a435014f21a7",
+        "id": "e4b0f5dc8e8464bf",
         "z": "43c4ee3ee4757f3c",
         "x": 720,
         "y": 2340,
-        "g": "21a0eff6478f40ec"
+        "g": "068394431a6d7ef2"
     },
     {
         "type": "function",
@@ -90687,11 +90687,11 @@
                 "dece019c79a07993"
             ]
         ],
-        "id": "e4b2bc98ebba0a9f",
+        "id": "c5ed87257945d19a",
         "z": "43c4ee3ee4757f3c",
         "x": 980,
         "y": 2340,
-        "g": "21a0eff6478f40ec"
+        "g": "068394431a6d7ef2"
     },
     {
         "type": "switch",
@@ -90714,11 +90714,11 @@
                 "12df328367013dd2"
             ]
         ],
-        "id": "049a0188b77f0dbf",
+        "id": "7a545e8ba97fcd83",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4560,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "change",
@@ -90744,11 +90744,11 @@
                 "tot": "str"
             }
         ],
-        "id": "0855939c2762f90d",
+        "id": "9058f6217ee5c7be",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4560,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "rbe",
@@ -90762,14 +90762,14 @@
         "topi": "topic",
         "wires": [
             [
-                "0855939c2762f90d"
+                "9058f6217ee5c7be"
             ]
         ],
-        "id": "497bf74636204164",
+        "id": "1d2491ea3fb7d2f8",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4560,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -90784,14 +90784,14 @@
         "inputs": 0,
         "wires": [
             [
-                "497bf74636204164"
+                "1d2491ea3fb7d2f8"
             ]
         ],
-        "id": "56becb0c4a9bf76f",
+        "id": "981ec02e1f2776b9",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4560,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link out",
@@ -90801,11 +90801,11 @@
             "031e62b0bf3df7d7"
         ],
         "wires": [],
-        "id": "da3a2dc47684d057",
+        "id": "cc8ea5221c6f9555",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4620,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "change",
@@ -90817,7 +90817,7 @@
         "reg": false,
         "wires": [
             [
-                "da3a2dc47684d057"
+                "cc8ea5221c6f9555"
             ]
         ],
         "rules": [
@@ -90831,11 +90831,11 @@
                 "tot": "str"
             }
         ],
-        "id": "a09c691e8aa76d56",
+        "id": "4b2c85ce263de297",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4620,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "rbe",
@@ -90849,14 +90849,14 @@
         "topi": "topic",
         "wires": [
             [
-                "a09c691e8aa76d56"
+                "4b2c85ce263de297"
             ]
         ],
-        "id": "61e8ace2b6e7c165",
+        "id": "86b7dc82af36bff9",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4620,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -90871,14 +90871,14 @@
         "inputs": 0,
         "wires": [
             [
-                "61e8ace2b6e7c165"
+                "86b7dc82af36bff9"
             ]
         ],
-        "id": "c51b9221f16ec953",
+        "id": "8d77a7b67fc862a1",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4620,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_gauge",
@@ -90903,11 +90903,11 @@
         "wires": [],
         "group": "1179fa790d2d89ca",
         "order": 18,
-        "id": "592464eec6eb2201",
+        "id": "ea0238eada9f068e",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4680,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_gauge",
@@ -90932,11 +90932,11 @@
         "wires": [],
         "group": "1179fa790d2d89ca",
         "order": 19,
-        "id": "a0648c6e8bcbcc16",
+        "id": "7e02676fbf2368fb",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4680,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link in",
@@ -90946,14 +90946,14 @@
         ],
         "wires": [
             [
-                "592464eec6eb2201"
+                "ea0238eada9f068e"
             ]
         ],
-        "id": "ba52f2ed23be3194",
+        "id": "9f1eebd658730e7d",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4680,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_gauge",
@@ -90978,11 +90978,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 16,
-        "id": "ab8999bfa358f42c",
+        "id": "592d9bd4bd10a4a8",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4680,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_gauge",
@@ -91007,11 +91007,11 @@
         "wires": [],
         "group": "e3cc96332cd59f07",
         "order": 17,
-        "id": "01d04f06b5aeab3d",
+        "id": "c0b5c9fe7ac9f079",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4740,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link in",
@@ -91021,14 +91021,14 @@
         ],
         "wires": [
             [
-                "ab8999bfa358f42c"
+                "592d9bd4bd10a4a8"
             ]
         ],
-        "id": "91449396628b2a5b",
+        "id": "94bb00b6c6c0fb43",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4740,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_text",
@@ -91046,11 +91046,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 7,
-        "id": "2b8de81707cb2dcd",
+        "id": "6ec61fa5ea3b6b18",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4740,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91065,14 +91065,14 @@
         "inputs": 0,
         "wires": [
             [
-                "2b8de81707cb2dcd"
+                "6ec61fa5ea3b6b18"
             ]
         ],
-        "id": "d7682bdc81bdc68f",
+        "id": "b32e2dc28e1f9355",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4740,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_text",
@@ -91090,11 +91090,11 @@
         "wires": [],
         "group": "bf4af523ba16d457",
         "order": 11,
-        "id": "283a3f0b8b8cbc53",
+        "id": "1d9280cce88c10ba",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4800,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91109,14 +91109,14 @@
         "inputs": 0,
         "wires": [
             [
-                "283a3f0b8b8cbc53"
+                "1d9280cce88c10ba"
             ]
         ],
-        "id": "5cf8d886dcdc3826",
+        "id": "c159e0a3291cb807",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4800,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link out",
@@ -91126,11 +91126,11 @@
             "8b3d729fe630c248"
         ],
         "wires": [],
-        "id": "b17d676599926b20",
+        "id": "99fd87ce315dfe9a",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4800,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "function",
@@ -91144,17 +91144,17 @@
         "libs": [],
         "wires": [
             [
-                "b17d676599926b20"
+                "99fd87ce315dfe9a"
             ],
             [
                 "d233c56ec779154b"
             ]
         ],
-        "id": "c0229a4f41f6a9fd",
+        "id": "691dc77146ffcafd",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4800,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "trigger",
@@ -91173,14 +91173,14 @@
         "outputs": 1,
         "wires": [
             [
-                "c0229a4f41f6a9fd"
+                "691dc77146ffcafd"
             ]
         ],
-        "id": "bd077635159f11e7",
+        "id": "ed6e070fbbffdd1d",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4860,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "ui_numeric",
@@ -91200,16 +91200,16 @@
         "className": "",
         "wires": [
             [
-                "bd077635159f11e7"
+                "ed6e070fbbffdd1d"
             ]
         ],
         "group": "26d9e6cf24507b4f",
         "order": 12,
-        "id": "16eeb1e7614781f6",
+        "id": "576fbb870067929b",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4860,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link in",
@@ -91219,14 +91219,14 @@
         ],
         "wires": [
             [
-                "e1ad3693136debf1"
+                "5c6787e6d98826e3"
             ]
         ],
-        "id": "a3675b9cfc6ee639",
+        "id": "8e5854147e75b134",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4860,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "function",
@@ -91240,14 +91240,14 @@
         "libs": [],
         "wires": [
             [
-                "16eeb1e7614781f6"
+                "576fbb870067929b"
             ]
         ],
-        "id": "e1ad3693136debf1",
+        "id": "5c6787e6d98826e3",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4860,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "link in",
@@ -91257,14 +91257,14 @@
         ],
         "wires": [
             [
-                "e1ad3693136debf1"
+                "5c6787e6d98826e3"
             ]
         ],
-        "id": "227816889686df28",
+        "id": "a205eed2f27778e7",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4920,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "inject",
@@ -91283,17 +91283,17 @@
         "payloadType": "date",
         "wires": [
             [
-                "e1ad3693136debf1"
+                "5c6787e6d98826e3"
             ]
         ],
-        "id": "a7e18beb5d34cf99",
+        "id": "a2c3f9576d9aed63",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4920,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
-        "id": "f103d0c36f92f22e",
+        "id": "e7fdfc9813d5e123",
         "type": "ui_group",
         "name": "OVERVIEW",
         "tab": "a5be8588.b8fbc8",
@@ -91305,7 +91305,7 @@
     },
     {
         "type": "ui_template",
-        "group": "f103d0c36f92f22e",
+        "group": "e7fdfc9813d5e123",
         "name": "Overview",
         "order": 1,
         "width": "6",
@@ -91319,11 +91319,11 @@
             []
         ],
         "format": "<style>\n.pio-ov { width: 100%; font-size: 14px; line-height: 1.2; }\n.pio-ov table { width: 100%; border-collapse: collapse; table-layout: fixed; }\n.pio-ov td, .pio-ov th { padding: 4px 6px; text-align: right; white-space: nowrap; }\n.pio-ov th { font-weight: normal; opacity: .7; }\n.pio-ov th:first-child { width: 32%; }\n.pio-ov td:first-child { text-align: left; }\n.pio-ov td + td { font-weight: bold; }\n.pio-ov td.off { font-weight: normal; opacity: .4; }\n.pio-ov .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px 4px;\n                 border-top: 1px solid #888; margin-top: 6px; padding-top: 8px; text-align: center; }\n.pio-ov .tiles small { display: block; opacity: .7; }\n</style>\n<div class=\"pio-ov\">\n<table>\n<tr><th></th><th>Zone 1</th><th>Zone 2</th></tr>\n<tr><td>Room target</td><td class=\"off\">–</td><td>{{msg.payload.z2.roomTarget}}</td></tr>\n<tr><td>Room</td><td class=\"off\">–</td><td>{{msg.payload.z2.room}}</td></tr>\n<tr><td>Water target</td><td>{{msg.payload.z1.target}}</td><td>{{msg.payload.z2.target}}</td></tr>\n<tr><td>Water</td><td>{{msg.payload.z1.water}}</td><td>{{msg.payload.z2.water}}</td></tr>\n<tr><td>Pump</td><td ng-class=\"{off: msg.payload.z1.pump === 'Off'}\">{{msg.payload.z1.pump}}</td><td ng-class=\"{off: msg.payload.z2.pump === 'Off'}\">{{msg.payload.z2.pump}}</td></tr>\n<tr><td>Mixing</td><td class=\"off\">no valve</td><td>{{msg.payload.z2.valve}}</td></tr>\n</table>\n<div class=\"tiles\">\n<div><small>Inlet</small><b>{{msg.payload.inlet}}</b></div>\n<div><small>Outlet</small><b>{{msg.payload.outlet}}</b></div>\n<div><small>Flow</small><b>{{msg.payload.flow}}</b></div>\n<div><small>Compressor</small><b ng-style=\"{color: msg.payload.freqColor}\">{{msg.payload.freq}}</b></div>\n<div><small>Outside</small><b>{{msg.payload.outside}}</b></div>\n<div><small>DHW tank</small><b>{{msg.payload.dhw}}</b></div>\n</div>\n</div>",
-        "id": "8e19797966263497",
+        "id": "18c43f56a529ccc2",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4920,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "function",
@@ -91336,15 +91336,15 @@
         "libs": [],
         "wires": [
             [
-                "8e19797966263497"
+                "18c43f56a529ccc2"
             ]
         ],
         "func": "// keep the latest value of every topic, send the whole card each time\nconst raw = context.get('raw') || {};\nconst value = parseFloat(msg.payload);\nif (!Number.isFinite(value)) { return null; }\nraw[msg.topic.split('/').pop()] = value;\ncontext.set('raw', raw);\n\nconst FULLY_OPEN = 35;\nconst show = (name, unit) => raw[name] === undefined ? \"–\" : `${raw[name]}${unit}`;\nconst pump = name => raw[name] === 1 ? \"On\" : raw[name] === 0 ? \"Off\" : \"–\";\nconst valve = v => {\n    if (v === undefined || v < 0) { return \"–\"; } // -0.5 = no value in the packet\n    const state = v === 0 ? \"closed\" : v >= FULLY_OPEN - 1 ? \"open\" : \"\";\n    return `${Math.min(100, Math.round(v / FULLY_OPEN * 100))} % ${state}`.trim();\n};\nconst hzColor = v => !v ? \"#888\" : v <= 36.0 ? \"#00b500\" : v <= 69.0 ? \"#e6e600\" : \"#f25555\";\nreturn {payload: {\n    z1: {target: show(\"Z1_Water_Target_Temp\", \" °C\"), water: show(\"Z1_Water_Temp\", \" °C\"), pump: pump(\"Z1_Pump_State\")},\n    z2: {target: show(\"Z2_Water_Target_Temp\", \" °C\"), water: show(\"Z2_Water_Temp\", \" °C\"), pump: pump(\"Z2_Pump_State\"),\n         valve: valve(raw.Z2_Valve_PID), roomTarget: show(\"Z2_Heat_Request_Temp\", \" °C\"), room: show(\"Room_Thermostat_Temp\", \" °C\")},\n    outlet: show(\"Main_Outlet_Temp\", \" °C\"), inlet: show(\"Main_Inlet_Temp\", \" °C\"),\n    flow: show(\"Pump_Flow\", \" l/min\"), freq: show(\"Compressor_Freq\", \" Hz\"), freqColor: hzColor(raw.Compressor_Freq),\n    outside: show(\"Outside_Temp\", \" °C\"), dhw: show(\"DHW_Temp\", \" °C\")\n}};",
-        "id": "3743c758c8e40f26",
+        "id": "9aa30791165f42d9",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4920,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91359,14 +91359,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "f7e262a0dc3c950e",
+        "id": "8502bae06fb91bcb",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 4980,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91381,14 +91381,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "bfeced3f4f19933e",
+        "id": "395e1085db8a8cdf",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 4980,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91403,14 +91403,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "f1452a524af75e96",
+        "id": "731fab0ae58d79b6",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 4980,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91425,14 +91425,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "62f193850c65ecb0",
+        "id": "4a9821a3a4339996",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 4980,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91447,14 +91447,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "754590e483426a7d",
+        "id": "149521284f04a8e4",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 5040,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91469,14 +91469,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "bdeb3039e3ed35ac",
+        "id": "e93f29a615f9bfaf",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 5040,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91491,14 +91491,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "4e472ce7e35cf417",
+        "id": "d1e0099030746ecb",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 5040,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91513,14 +91513,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "8fdc2bd82365796c",
+        "id": "2bbca097acf8381a",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 5040,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91535,14 +91535,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "3411200681e895aa",
+        "id": "b75e92833318012c",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 5100,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91557,14 +91557,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "0c7a9e6647bd03bc",
+        "id": "346caa7b221b5d43",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 5100,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91579,14 +91579,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "f6370d0f0322a942",
+        "id": "d882d7b6eeb025f0",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 5100,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91601,14 +91601,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "5a3d7700618e2530",
+        "id": "5a83e718728eb786",
         "z": "8c9d42231fd19d3c",
         "x": 980,
         "y": 5100,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91623,14 +91623,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "6a5c68979e2ac723",
+        "id": "5739cd233e4c9cf6",
         "z": "8c9d42231fd19d3c",
         "x": 200,
         "y": 5160,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91645,14 +91645,14 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "5e8bfc0d81eb6e03",
+        "id": "2a7693c178166bbc",
         "z": "8c9d42231fd19d3c",
         "x": 460,
         "y": 5160,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
     },
     {
         "type": "mqtt in",
@@ -91667,14 +91667,106 @@
         "inputs": 0,
         "wires": [
             [
-                "3743c758c8e40f26"
+                "9aa30791165f42d9"
             ]
         ],
-        "id": "a156ff5adb6c3866",
+        "id": "bae78f9c8798bc1c",
         "z": "8c9d42231fd19d3c",
         "x": 720,
         "y": 5160,
-        "g": "f53af87e581a118b"
+        "g": "4bb5053be93c6e92"
+    },
+    {
+        "type": "ui_text",
+        "width": 6,
+        "height": 1,
+        "name": "Compressor stopped for",
+        "label": "Compressor stopped for",
+        "format": "{{msg.payload}}",
+        "layout": "row-spread",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": "",
+        "color": "#000000",
+        "wires": [],
+        "group": "bf4af523ba16d457",
+        "order": 17,
+        "id": "b2c230bea67ab7e7",
+        "z": "8c9d42231fd19d3c",
+        "x": 980,
+        "y": 5160,
+        "g": "4bb5053be93c6e92"
+    },
+    {
+        "type": "function",
+        "name": "Compressor stopped for",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "wires": [
+            [
+                "b2c230bea67ab7e7"
+            ]
+        ],
+        "func": "// inputs: Compressor_Freq, and a tick every minute to move the time on\nconst KEY = 'piomar_compressor_stopped_at';\nif (msg.topic !== 'tick') {\n    const freq = parseFloat(msg.payload);\n    if (!Number.isFinite(freq)) { return null; }\n    context.set('running', freq > 0);\n    if (freq > 0) { global.set(KEY, undefined, \"file\"); }\n    else if (!global.get(KEY, \"file\")) { global.set(KEY, Date.now(), \"file\"); }\n}\nconst running = context.get('running');\nif (running === undefined) { return null; } // nothing from the heat pump since the start\nif (running) { return {payload: \"–\"}; }\nconst min = Math.max(0, Math.floor((Date.now() - global.get(KEY, \"file\")) / 60000));\nconst h = Math.floor(min / 60);\nreturn {payload: h >= 24 ? \"> 1 day\" : h ? `${h} h ${min % 60} min` : `${min} min`};",
+        "id": "401c4f8890ce975c",
+        "z": "8c9d42231fd19d3c",
+        "x": 200,
+        "y": 5220,
+        "g": "4bb5053be93c6e92"
+    },
+    {
+        "type": "mqtt in",
+        "name": "Compressor_Freq",
+        "topic": "panasonic_heat_pump/main/Compressor_Freq",
+        "qos": "0",
+        "datatype": "auto-detect",
+        "broker": "92e5b2c.00a8b5",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "wires": [
+            [
+                "401c4f8890ce975c"
+            ]
+        ],
+        "id": "9f4e6b0672747d52",
+        "z": "8c9d42231fd19d3c",
+        "x": 460,
+        "y": 5220,
+        "g": "4bb5053be93c6e92"
+    },
+    {
+        "type": "inject",
+        "name": "every minute",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "60",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "tick",
+        "payload": "",
+        "payloadType": "date",
+        "wires": [
+            [
+                "401c4f8890ce975c"
+            ]
+        ],
+        "id": "41d97d9f988f0aa4",
+        "z": "8c9d42231fd19d3c",
+        "x": 720,
+        "y": 5220,
+        "g": "4bb5053be93c6e92"
     },
     {
         "id": "9edb394e313b9143",
@@ -91775,7 +91867,7 @@
         }
     },
     {
-        "id": "21a0eff6478f40ec",
+        "id": "068394431a6d7ef2",
         "type": "group",
         "z": "43c4ee3ee4757f3c",
         "name": "piomar custom",
@@ -91783,10 +91875,10 @@
             "label": true
         },
         "nodes": [
-            "83f6690f9f661b4d",
-            "41c41da101603aee",
-            "d2e9a435014f21a7",
-            "e4b2bc98ebba0a9f"
+            "3c9baf99eef6e042",
+            "059c404a0b7fd336",
+            "e4b0f5dc8e8464bf",
+            "c5ed87257945d19a"
         ],
         "x": 34,
         "y": 2300,
@@ -91794,7 +91886,7 @@
         "h": 120
     },
     {
-        "id": "f53af87e581a118b",
+        "id": "4bb5053be93c6e92",
         "type": "group",
         "z": "8c9d42231fd19d3c",
         "name": "piomar custom",
@@ -91802,53 +91894,57 @@
             "label": true
         },
         "nodes": [
-            "049a0188b77f0dbf",
-            "0855939c2762f90d",
-            "497bf74636204164",
-            "56becb0c4a9bf76f",
-            "da3a2dc47684d057",
-            "a09c691e8aa76d56",
-            "61e8ace2b6e7c165",
-            "c51b9221f16ec953",
-            "592464eec6eb2201",
-            "a0648c6e8bcbcc16",
-            "ba52f2ed23be3194",
-            "ab8999bfa358f42c",
-            "01d04f06b5aeab3d",
-            "91449396628b2a5b",
-            "2b8de81707cb2dcd",
-            "d7682bdc81bdc68f",
-            "283a3f0b8b8cbc53",
-            "5cf8d886dcdc3826",
-            "b17d676599926b20",
-            "c0229a4f41f6a9fd",
-            "bd077635159f11e7",
-            "16eeb1e7614781f6",
-            "a3675b9cfc6ee639",
-            "e1ad3693136debf1",
-            "227816889686df28",
-            "a7e18beb5d34cf99",
-            "8e19797966263497",
-            "3743c758c8e40f26",
-            "f7e262a0dc3c950e",
-            "bfeced3f4f19933e",
-            "f1452a524af75e96",
-            "62f193850c65ecb0",
-            "754590e483426a7d",
-            "bdeb3039e3ed35ac",
-            "4e472ce7e35cf417",
-            "8fdc2bd82365796c",
-            "3411200681e895aa",
-            "0c7a9e6647bd03bc",
-            "f6370d0f0322a942",
-            "5a3d7700618e2530",
-            "6a5c68979e2ac723",
-            "5e8bfc0d81eb6e03",
-            "a156ff5adb6c3866"
+            "7a545e8ba97fcd83",
+            "9058f6217ee5c7be",
+            "1d2491ea3fb7d2f8",
+            "981ec02e1f2776b9",
+            "cc8ea5221c6f9555",
+            "4b2c85ce263de297",
+            "86b7dc82af36bff9",
+            "8d77a7b67fc862a1",
+            "ea0238eada9f068e",
+            "7e02676fbf2368fb",
+            "9f1eebd658730e7d",
+            "592d9bd4bd10a4a8",
+            "c0b5c9fe7ac9f079",
+            "94bb00b6c6c0fb43",
+            "6ec61fa5ea3b6b18",
+            "b32e2dc28e1f9355",
+            "1d9280cce88c10ba",
+            "c159e0a3291cb807",
+            "99fd87ce315dfe9a",
+            "691dc77146ffcafd",
+            "ed6e070fbbffdd1d",
+            "576fbb870067929b",
+            "8e5854147e75b134",
+            "5c6787e6d98826e3",
+            "a205eed2f27778e7",
+            "a2c3f9576d9aed63",
+            "18c43f56a529ccc2",
+            "9aa30791165f42d9",
+            "8502bae06fb91bcb",
+            "395e1085db8a8cdf",
+            "731fab0ae58d79b6",
+            "4a9821a3a4339996",
+            "149521284f04a8e4",
+            "e93f29a615f9bfaf",
+            "d1e0099030746ecb",
+            "2bbca097acf8381a",
+            "b75e92833318012c",
+            "346caa7b221b5d43",
+            "d882d7b6eeb025f0",
+            "5a83e718728eb786",
+            "5739cd233e4c9cf6",
+            "2a7693c178166bbc",
+            "bae78f9c8798bc1c",
+            "b2c230bea67ab7e7",
+            "401c4f8890ce975c",
+            "9f4e6b0672747d52",
+            "41d97d9f988f0aa4"
         ],
         "x": 34,
         "y": 4520,
         "w": 1092,
-        "h": 720
+        "h": 780
     }
 ]

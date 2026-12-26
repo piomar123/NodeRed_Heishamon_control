@@ -365,6 +365,31 @@ for t in ("Z1_Water_Target_Temp", "Z2_Water_Target_Temp", "Z1_Water_Temp", "Z2_W
           "Compressor_Freq", "Outside_Temp", "DHW_Temp", "Z2_Heat_Request_Temp", "Room_Thermostat_Temp"):
     mqtt_in(TAB_DASH, f"panasonic_heat_pump/main/{t}", [collect], t)
 
+# 15. "Compressor stopped for" under "Compressor runtime" in Home HEAT PUMP ("–" while it runs).
+stopped_row = add(TAB_DASH, ui_insert_after(pump, "Compressor runtime",
+                                            dict(ui_text("Compressor stopped for"), format="{{msg.payload}}")))
+stopped = add(TAB_DASH, {"type": "function", "name": "Compressor stopped for", "outputs": 1, "timeout": 0,
+    "noerr": 0, "initialize": "", "finalize": "", "libs": [], "wires": [[stopped_row]],
+    "func": """// inputs: Compressor_Freq, and a tick every minute to move the time on
+const KEY = 'piomar_compressor_stopped_at';
+if (msg.topic !== 'tick') {
+    const freq = parseFloat(msg.payload);
+    if (!Number.isFinite(freq)) { return null; }
+    context.set('running', freq > 0);
+    if (freq > 0) { global.set(KEY, undefined, "file"); }
+    else if (!global.get(KEY, "file")) { global.set(KEY, Date.now(), "file"); }
+}
+const running = context.get('running');
+if (running === undefined) { return null; } // nothing from the heat pump since the start
+if (running) { return {payload: "–"}; }
+const min = Math.max(0, Math.floor((Date.now() - global.get(KEY, "file")) / 60000));
+const h = Math.floor(min / 60);
+return {payload: h >= 24 ? "> 1 day" : h ? `${h} h ${min % 60} min` : `${min} min`};"""})
+mqtt_in(TAB_DASH, "panasonic_heat_pump/main/Compressor_Freq", [stopped], "Compressor_Freq")
+add(TAB_DASH, {"type": "inject", "name": "every minute", "props": [{"p": "topic", "vt": "str"}], "repeat": "60",
+               "crontab": "", "once": False, "onceDelay": 0.1, "topic": "tick", "payload": "", "payloadType": "date",
+               "wires": [[stopped]]})
+
 # 10. Dashboard theme (ui_base is not part of upstream exports)
 flows.append(live["9edb394e313b9143"])
 
